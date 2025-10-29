@@ -1,0 +1,25 @@
+<div class="container mt-4">
+  <h4>Simple Calculator (.NET API)</h4>
+
+  <div class="mb-3">
+    <input type="number" [(ngModel)]="num1" placeholder="Enter first number" class="form-control mb-2">
+    <input type="number" [(ngModel)]="num2" placeholder="Enter second number" class="form-control mb-2">
+
+    <select [(ngModel)]="op" class="form-select mb-3">
+      <option value="+">+</option>
+      <option value="-">-</option>
+      <option value="*">*</option>
+      <option value="/">/</option>
+    </select>
+
+    <button class="btn btn-primary" (click)="calculate()">Calculate</button>
+  </div>
+
+  <div *ngIf="result !== undefined">
+    <h5>Result: {{ result }}</h5>
+  </div>
+
+  <div *ngIf="errorMessage" class="text-danger">
+    {{ errorMessage }}
+  </div>
+</div>

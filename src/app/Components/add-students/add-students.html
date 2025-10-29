@@ -1,0 +1,30 @@
+<div class="container mt-5">
+  <h2>Student Registration Form</h2>
+  <form [formGroup]="StudentsData" (ngSubmit)="saveUpdateStudents()">
+    
+    
+    <div class="mb-3">
+      <label class="form-label" for="name">Name</label>
+      <input id="name" class="form-control" name="name" type="text" formControlName="name" placeholder="Enter  name" required>
+    </div>
+
+    
+    <div class="mb-3">
+      <label class="form-label" for="class">Class</label>
+      <input id="class" class="form-control" name="class" type="text" formControlName="class" placeholder="Enter class" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label" for="rollNo">RollNo</label>
+      <input id="rollNo" class="form-control" name="rollNo" type="text" formControlName="rollNo" placeholder="Enter rollNo" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label" for="class">phoneNo</label>
+      <input id="phoneNo" class="form-control" name="phoneNo" type="text" formControlName="phoneNo" placeholder="Enter phoneNo" required>
+    </div>
+
+   
+    <button class="btn btn-primary" type="submit">Add</button>
+  </form>
+</div>
